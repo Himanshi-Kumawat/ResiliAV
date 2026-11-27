@@ -6,7 +6,7 @@ export const INITIAL_METRICS = {
   autonomousMode: 'Autonomous Mode | Level 4',
   securityHealth: 'Normal', // 'Normal' | 'Threat Detected' | 'Mitigated'
   totalAttacksDetected: 7,
-  detectionAccuracy: 98.6, // Or 99.78% in extended benchmark
+  detectionAccuracy: 99.78, // Final extended benchmark (60,000 packets)
   speed: 62, // km/h
   safeSpeedLimit: 50, // km/h hard-lock
   batteryLevel: 78, // %
@@ -106,15 +106,15 @@ export const INITIAL_EVENTS = [
 ];
 
 export const MODEL_PERFORMANCE_METRICS = {
-  accuracy: 98.6,
-  precision: 97.9,
-  recall: 96.8,
-  f1Score: 97.3,
+  accuracy: 99.78,
+  precision: 99.80,
+  recall: 99.78,
+  f1Score: 99.79,
   latency: 1.48, // ms
   fpr: 0.021, // %
   confusionMatrix: {
-    normal: { normal: 942, attack: 18 },
-    attack: { normal: 12, attack: 928 }
+    normal: { normal: 8393, attack: 7 },
+    attack: { normal: 8, attack: 3592 }
   }
 };
 
